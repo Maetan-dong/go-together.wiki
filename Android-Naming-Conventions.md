@@ -664,8 +664,8 @@ limitations under the License.
 
 ### Camel Case
 
-TextView tvUserName = (TextView) findViewById(R.id.tvUserName);
+TextView textUserName = (TextView) findViewById(R.id.textUserName);
 
 ### Small Caps and Underscores
 
-TextView tvUserName = (TextView) findViewById(R.id.tv_user_name);
+TextView textUserName = (TextView) findViewById(R.id.text_user_name);
