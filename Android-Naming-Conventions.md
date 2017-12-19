@@ -669,3 +669,5 @@ TextView textUserName = (TextView) findViewById(R.id.textUserName);
 ### Small Caps and Underscores
 
 TextView textUserName = (TextView) findViewById(R.id.text_user_name);
+
+### Run formatting on a XML file (CTRL+ALT+SHIFT+L by default)
