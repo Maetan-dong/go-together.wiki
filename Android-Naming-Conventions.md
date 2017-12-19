@@ -659,3 +659,13 @@ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
 ```
+
+# Reference Information
+
+### Camel Case
+
+TextView tvUserName = (TextView) findViewById(R.id.tvUserName);
+
+### Small Caps and Underscores
+
+TextView tvUserName = (TextView) findViewById(R.id.tv_user_name);
