@@ -670,4 +670,10 @@ TextView textUserName = (TextView) findViewById(R.id.textUserName);
 
 TextView textUserName = (TextView) findViewById(R.id.text_user_name);
 
-### Run formatting on a XML file (CTRL+ALT+SHIFT+L by default)
+### Rearrange formatting on a XML file 
+
+1. Choose File > Settings > Code Style > XML > Set from > Predefined Style > Android
+2. Set File > Settings > Editor > Formatting > Show "Reformat Code" dialog
+3. Run formatting on a XML file (CTRL+ALT+L by default)
+
+
